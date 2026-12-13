@@ -1,10 +1,21 @@
 # h1756
 
-**Datos regulatorios españoles listos para consultar: CNMV, ESMA, GLEIF y Banco de España, con la fuente oficial y la fecha de cada dato.**
+Español · [English](README.en.md) · [h1756.es](https://h1756.es/)
 
-Opero un conjunto de webs que reconstruyen registros financieros públicos de forma reproducible y enlazan cada cifra con el documento oficial del que sale. Para quién: gestoras, áreas de cumplimiento, research, fintechs y consultoras que necesitan estos datos limpios y fechados sin montar su propia captura.
+**Datos financieros de España y la Unión Europea con fecha y fuente oficial.**
 
-## Webs que opero
+Reúno registros de la CNMV, ESMA, GLEIF y el Banco de España. Puedes consultar cada cifra en la web y comprobarla en el documento original.
+
+## Consulta los datos desde tu asistente de IA
+
+[Guía de conexión](https://mcp.h1756.es/) · [Registro oficial de MCP](https://registry.modelcontextprotocol.io/v0.1/servers?search=es.h1756.mcp&version=latest)
+
+Añade `https://mcp.h1756.es/mcp` como servidor MCP remoto. Prueba estas preguntas y pide los enlaces a las fuentes.
+
+- ¿Qué datos oficiales y qué perfil de riesgo tiene Banco Santander (ES0113900J37)?
+- ¿Qué dice ESMA sobre la liquidez de Solaria (ES0165386014) y qué posiciones cortas publica la CNMV?
+
+## Webs de datos financieros
 
 | Web | Qué responde | Fuente oficial | Datos a |
 |---|---|---|---|
@@ -17,11 +28,7 @@ Opero un conjunto de webs que reconstruyen registros financieros públicos de fo
 | [Cuentas de cotizadas](https://cuentas.h1756.es/?utm_source=github&utm_medium=profile&utm_campaign=perfil-2026-12) | Cuentas de las cotizadas españolas por ejercicio; si un concepto no se publica, dice «no publicado», nunca 0 | Informes ESEF (filings.xbrl.org) · GLEIF | ![](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcuentas.h1756.es%2Festado.json&query=%24.data_as_of&label=&color=0b7285) |
 | [IA en la banca](https://banca-ia.h1756.es/?utm_source=github&utm_medium=profile&utm_campaign=perfil-2026-12) | Lo que declaran los bancos sobre IA frente a los datos oficiales de empleo y oficinas | Banco de España · AEB · INE | ![](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fbanca-ia.h1756.es%2Festado.json&query=%24.data_as_of&label=&color=0b7285) |
 
-La columna «Datos a» se lee en directo del `estado.json` público de cada web: si una fuente se retrasa, se ve aquí.
-
-## Conéctalo a tu asistente de IA
-
-Servidor MCP público en el [Registro Oficial de MCP](https://registry.modelcontextprotocol.io/v0.1/servers?search=es.h1756.mcp&version=latest) como `es.h1756.mcp/h1756-mcp`, con endpoint `mcp.h1756.es/mcp`. Resuelve entidades por nombre, ISIN o LEI, saca la ficha de un instrumento (FIRDS, GLEIF), el perfil de una entidad y las sanciones publicadas, y cita la fuente oficial en cada respuesta.
+Las fechas proceden del fichero público `estado.json` de cada web. Permiten ver hasta qué día llega cada serie.
 
 ## Cómo comprobarlo
 
