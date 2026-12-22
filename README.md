@@ -27,7 +27,7 @@ Herramientas propias, con licencia MIT:
 
 **Tercer premio** para [Madrid Refugio](https://madridrefugio.es/) (rutas a la sombra por Madrid) en los Premios a la Reutilización de Datos Abiertos del Ayuntamiento de Madrid 2026, categoría de servicios web, aplicaciones y visualizaciones. [Código](https://github.com/Huntsman1756/madrid-refugio-public).
 
-Otros proyectos presentados a concursos, sin premio:
+Otros proyectos presentados a concursos:
 
 - [Valencia Proactiva](https://vlcproactiva.es/): datos municipales de València. [Código](https://github.com/Huntsman1756/Valencia_Proactiva).
 - [SALIDA CyL](https://salidacyl.es/): orientación sobre FP y empleo en Castilla y León. [Código](https://github.com/Huntsman1756/concursos_cyl).

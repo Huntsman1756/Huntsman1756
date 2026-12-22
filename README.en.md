@@ -29,7 +29,7 @@ My own tools, MIT licensed:
 
 **Third prize** for [Madrid Refugio](https://madridrefugio.es/) (shaded walking routes across Madrid) in the 2026 Madrid City Council Open Data Reuse Awards, category of web services, applications and visualisations. [Code](https://github.com/Huntsman1756/madrid-refugio-public).
 
-Other competition entries, which did not win a prize:
+Other competition entries:
 
 - [Valencia Proactiva](https://vlcproactiva.es/): city data for València. [Code](https://github.com/Huntsman1756/Valencia_Proactiva).
 - [SALIDA CyL](https://salidacyl.es/): vocational training and jobs guidance for Castilla y León. [Code](https://github.com/Huntsman1756/concursos_cyl).
