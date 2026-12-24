@@ -23,4 +23,4 @@ Desarrollo webs con datos oficiales de España y herramientas de código abierto
 
 También mantengo un [servidor MCP](https://mcp.h1756.es/) con datos financieros oficiales: `https://mcp.h1756.es/mcp`
 
-También he contribuido a [Gloomberb](https://github.com/gloom-sh/gloomberb/pull/865), un terminal financiero de código abierto.
+He contribuido a [Gloomberb](https://github.com/gloom-sh/gloomberb/pull/865), un terminal financiero de código abierto.

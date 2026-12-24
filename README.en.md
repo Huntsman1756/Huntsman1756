@@ -23,4 +23,4 @@ I build websites with official Spanish data, and open-source tools. The websites
 
 I also run an [MCP server](https://mcp.h1756.es/) with official financial data: `https://mcp.h1756.es/mcp`
 
-I have also contributed to [Gloomberb](https://github.com/gloom-sh/gloomberb/pull/865), an open-source finance terminal.
+I have contributed to [Gloomberb](https://github.com/gloom-sh/gloomberb/pull/865), an open-source finance terminal.
