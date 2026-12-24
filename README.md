@@ -31,7 +31,7 @@ Herramientas propias, con licencia MIT:
 
 ## Cómo mantengo las webs
 
-Con un sistema propio, de código privado: modelos de IA programan cada cambio, otro modelo distinto lo revisa y solo se publica si pasa las pruebas automáticas. Si una web falla al desplegarse, vuelve sola a la versión anterior.
+Con un sistema propio, de código privado: modelos de IA programan la mayoría de los cambios, otro modelo distinto los revisa y solo se publican si pasan las pruebas automáticas. Si una web falla al desplegarse, vuelve sola a la versión anterior.
 
 ## Datos financieros en tu asistente de IA
 

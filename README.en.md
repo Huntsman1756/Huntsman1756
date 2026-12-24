@@ -31,7 +31,7 @@ My own tools, MIT licensed:
 
 ## How I maintain the websites
 
-With my own system, whose code is private: AI models write each change, a different model reviews it, and it is published only if it passes the automated checks. If a website fails when deployed, it rolls back to the previous version on its own.
+With my own system, whose code is private: AI models write most of the changes, a different model reviews them, and they are published only if they pass the automated checks. If a website fails when deployed, it rolls back to the previous version on its own.
 
 ## Financial data in your AI assistant
 
