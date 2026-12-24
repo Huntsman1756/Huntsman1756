@@ -1,6 +1,6 @@
 Español · [English](README.en.md)
 
-Desarrollo webs con datos oficiales de España y herramientas de código abierto. Las webs son gratuitas y cada dato lleva su fuente.
+Hago webs gratuitas con datos oficiales de España: trenes, ayudas, oposiciones, vivienda y mercados financieros. Casi todas nacieron de preguntas que me hacía. Cada dato lleva su fuente.
 
 <table>
 <tr>

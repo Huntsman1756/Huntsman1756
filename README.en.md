@@ -1,6 +1,6 @@
 [Español](README.md) · English
 
-I build websites with official Spanish data, and open-source tools. The websites are free, in Spanish, and every figure cites its source.
+I build free websites with official Spanish data: trains, benefits, public-sector jobs, housing and financial markets. Most of them started as questions I had myself. Every figure cites its source. The websites are in Spanish.
 
 <table>
 <tr>
