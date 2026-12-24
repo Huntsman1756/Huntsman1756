@@ -17,14 +17,21 @@ Hago webs gratuitas con datos oficiales y herramientas de código abierto.
 
 **3.er puesto** en los Premios a la Reutilización de Datos Abiertos del Ayuntamiento de Madrid 2026, con [Madrid Refugio](https://madridrefugio.es/): rutas a pie por la sombra. [Código](https://github.com/Huntsman1756/madrid-refugio-public).
 
-También presenté a concursos [Valencia Proactiva](https://vlcproactiva.es/), [Salida CyL](https://salidacyl.es/) y [Más joven que tú](https://masjovenquetu.h1756.es/).
+También presenté a concursos [Valencia Proactiva](https://vlcproactiva.es/), [Salida CyL](https://salidacyl.es/) y [Más joven que tú](https://masjovenquetu.h1756.es/). El código de los cuatro se puede consultar, pero solo el de Más joven que tú tiene licencia libre (MIT).
 
 ## Código abierto
+
+**Contribución a [Gloomberb](https://github.com/gloom-sh/gloomberb)**, un terminal financiero con más de 2.900 estrellas: [corregí un fallo](https://github.com/gloom-sh/gloomberb/pull/865) que podía impedir que funcionaran los complementos externos. El cambio ya forma parte del proyecto.
+
+Herramientas propias, con licencia MIT:
 
 - [spain-daily-mcp](https://github.com/Huntsman1756/spain-daily-mcp): luz, gasolina, tráfico y tiempo para tu asistente de IA.
 - [sports-schedule-mcp](https://github.com/Huntsman1756/sports-schedule-mcp): calendarios y resultados deportivos.
 - [nan-dictation](https://github.com/Huntsman1756/nan-dictation): dictado por voz en Windows.
-- [Gloomberb](https://github.com/gloom-sh/gloomberb): [corregí un fallo](https://github.com/gloom-sh/gloomberb/pull/865) en este terminal financiero, y el cambio ya está incluido.
+
+## Cómo mantengo las webs
+
+Con un sistema propio, de código privado: modelos de IA programan cada cambio, otro modelo distinto lo revisa y solo se publica si pasa las pruebas automáticas. Si una web falla al desplegarse, vuelve sola a la versión anterior.
 
 ## Datos financieros en tu asistente de IA
 

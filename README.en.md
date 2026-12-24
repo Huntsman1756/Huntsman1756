@@ -17,14 +17,21 @@ I build free websites with official Spanish data, and open-source tools. The web
 
 **Third place** in the Madrid City Council Open Data Reuse Awards 2026, with [Madrid Refugio](https://madridrefugio.es/): walking routes in the shade. [Code](https://github.com/Huntsman1756/madrid-refugio-public).
 
-I also entered contests with [Valencia Proactiva](https://vlcproactiva.es/), [Salida CyL](https://salidacyl.es/) and [Más joven que tú](https://masjovenquetu.h1756.es/).
+I also entered contests with [Valencia Proactiva](https://vlcproactiva.es/), [Salida CyL](https://salidacyl.es/) and [Más joven que tú](https://masjovenquetu.h1756.es/). You can read the code of all four, but only Más joven que tú has an open source (MIT) licence.
 
 ## Open source
+
+**Contribution to [Gloomberb](https://github.com/gloom-sh/gloomberb)**, a finance terminal with over 2,900 stars: [I fixed a bug](https://github.com/gloom-sh/gloomberb/pull/865) that could stop external plugins from working. The change is now part of the project.
+
+My own tools, MIT licensed:
 
 - [spain-daily-mcp](https://github.com/Huntsman1756/spain-daily-mcp): electricity, fuel, traffic and weather in Spain for your AI assistant.
 - [sports-schedule-mcp](https://github.com/Huntsman1756/sports-schedule-mcp): sports fixtures and results.
 - [nan-dictation](https://github.com/Huntsman1756/nan-dictation): voice dictation on Windows.
-- [Gloomberb](https://github.com/gloom-sh/gloomberb): [I fixed a bug](https://github.com/gloom-sh/gloomberb/pull/865) in this financial terminal; the change has been merged.
+
+## How I maintain the websites
+
+With my own system, whose code is private: AI models write each change, a different model reviews it, and it is published only if it passes the automated checks. If a website fails when deployed, it rolls back to the previous version on its own.
 
 ## Financial data in your AI assistant
 
