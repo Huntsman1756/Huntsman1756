@@ -20,6 +20,7 @@ I build websites with official Spanish data, and open-source tools. The websites
 - [spain-daily-mcp](https://github.com/Huntsman1756/spain-daily-mcp): electricity, fuel, traffic and weather in Spain for AI assistants.
 - [sports-schedule-mcp](https://github.com/Huntsman1756/sports-schedule-mcp): sports fixtures and results for AI assistants.
 - [nan-dictation](https://github.com/Huntsman1756/nan-dictation): voice dictation on Windows.
-- [Gloomberb](https://github.com/gloom-sh/gloomberb), a finance terminal: [I fixed external plugin loading](https://github.com/gloom-sh/gloomberb/pull/865) in the compiled app.
 
 I also run an [MCP server](https://mcp.h1756.es/) with official financial data: `https://mcp.h1756.es/mcp`
+
+I have also contributed to [Gloomberb](https://github.com/gloom-sh/gloomberb/pull/865), an open-source finance terminal.
