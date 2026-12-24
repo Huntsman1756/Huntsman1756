@@ -23,7 +23,3 @@ Desarrollo webs con datos oficiales de España y herramientas de código abierto
 - [Gloomberb](https://github.com/gloom-sh/gloomberb), terminal financiero: [corregí la carga de complementos externos](https://github.com/gloom-sh/gloomberb/pull/865) en el ejecutable.
 
 También mantengo un [servidor MCP](https://mcp.h1756.es/) con datos financieros oficiales: `https://mcp.h1756.es/mcp`
-
-## Cómo trabajo
-
-Uso un sistema propio en el que modelos de IA programan la mayoría de los cambios y otro modelo los revisa. Solo se publica lo que pasa las pruebas, y si un despliegue falla, vuelve a la versión anterior.

@@ -23,7 +23,3 @@ I build websites with official Spanish data, and open-source tools. The websites
 - [Gloomberb](https://github.com/gloom-sh/gloomberb), a finance terminal: [I fixed external plugin loading](https://github.com/gloom-sh/gloomberb/pull/865) in the compiled app.
 
 I also run an [MCP server](https://mcp.h1756.es/) with official financial data: `https://mcp.h1756.es/mcp`
-
-## How I work
-
-I use my own system, in which AI models write most of the changes and a different model reviews them. Only what passes the tests is published, and a failed deployment rolls back to the previous version.
