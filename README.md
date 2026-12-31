@@ -20,7 +20,8 @@ Hago webs gratuitas con datos oficiales de España: trenes, ayudas, oposiciones,
 - [spain-daily-mcp](https://github.com/Huntsman1756/spain-daily-mcp): luz, gasolina, tráfico y tiempo en España para asistentes de IA.
 - [sports-schedule-mcp](https://github.com/Huntsman1756/sports-schedule-mcp): calendarios y resultados deportivos para asistentes de IA.
 - [nan-dictation](https://github.com/Huntsman1756/nan-dictation): dictado por voz en Windows.
+- [rentas-anteriores](https://github.com/Huntsman1756/rentas-anteriores): comprueba deducciones olvidadas de la Renta (2022–2025) en local, sin enviar datos.
 
 También mantengo un [servidor MCP](https://mcp.h1756.es/) con datos financieros oficiales: `https://mcp.h1756.es/mcp`
 
-He contribuido a [Gloomberb](https://github.com/gloom-sh/gloomberb/pull/865), un terminal financiero de código abierto.
+He contribuido a [vacanza/holidays](https://github.com/vacanza/holidays/pull/4818) (corrección de 40 cierres históricos de la Bolsa de Madrid) y a [Gloomberb](https://github.com/gloom-sh/gloomberb/pull/865), un terminal financiero de código abierto.
