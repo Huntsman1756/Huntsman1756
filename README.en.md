@@ -20,7 +20,8 @@ I build free websites with official Spanish data: trains, benefits, public-secto
 - [spain-daily-mcp](https://github.com/Huntsman1756/spain-daily-mcp): electricity, fuel, traffic and weather in Spain for AI assistants.
 - [sports-schedule-mcp](https://github.com/Huntsman1756/sports-schedule-mcp): sports fixtures and results for AI assistants.
 - [nan-dictation](https://github.com/Huntsman1756/nan-dictation): voice dictation on Windows.
+- [rentas-anteriores](https://github.com/Huntsman1756/rentas-anteriores): check missed Spanish income tax deductions (2022–2025) locally, with zero data sent.
 
 I also run an [MCP server](https://mcp.h1756.es/) with official financial data: `https://mcp.h1756.es/mcp`
 
-I have contributed to [Gloomberb](https://github.com/gloom-sh/gloomberb/pull/865), an open-source finance terminal.
+I have contributed to [vacanza/holidays](https://github.com/vacanza/holidays/pull/4818) (fixing 40 historical Bolsa de Madrid market closures) and [Gloomberb](https://github.com/gloom-sh/gloomberb/pull/865), an open-source finance terminal.
